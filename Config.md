@@ -1,4 +1,4 @@
-## Create font
+## Create a font
 For create a font usable with texts drawing function, put an element in the list called `fonts`. Any element must have a name : for calling and a config : for size, weight and more. See [gmod font wiki](https://wiki.facepunch.com/gmod/Structures/FontData) for the config. Here, mandatories parameters. For load them call `LoadFont()` function only in client.  
 _Tip for name : `name = [Your project initials][Font size]`._  
 Example :
