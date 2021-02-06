@@ -1,14 +1,14 @@
-# Color
+## Color
 All color parameters use the `SetColor()`. You can just use the `Color()` function of gmod or put a string correspond to a color name in the config file.
-# Box and Rounded box
+## Box and Rounded box
 They function draw a box, `Box(x, y, width, height, color)` or a rounded box, `RoundedBox(cornerRadius, x, y, width, height, color)`.
-# Box border and Rounded box border
+## Box border and Rounded box border
 They function draw a box with border, `BoxBorder(x, y, width, height, color, borderRadius, borderColor)` or a rounded box with border, `RoundedBoxBorder(cornerRaduis, x, y, width, height, color, borderRadius, borderColor)`.
-# Outline box
+## Outline box
 They function draw a outline box, `OutlineBox(x, y, width, height, color, borderRadius)`.
-# Image and RotatedImage
+## Image and RotatedImage
 They function draw an image, `Image(x, y, width, height, material, color)` or a image with rotation `ImageRotated(x, y, width, height, rotation, material, color)`.
-# Text functions
+## Text functions
 With they function, you can get a text size in function of the font `GetTextSize(text, font)` and draw a text `Text(text, font, x, y, color, xalign, yalign)`. See [gmod text align wiki](https://wiki.facepunch.com/gmod/Enums/TEXT_ALIGN) for xalign and yalign.
 Example :
 ```lua
