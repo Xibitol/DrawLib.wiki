@@ -1,5 +1,6 @@
 ## Color
-All color parameters use the `SetColor()`. You can just use the `Color()` function of gmod or put a string correspond to a color name in the config file.
+In all parameters of functions that require colors, you can use gmod's `Color()` function or the name of one of your colors.  
+See [Add a color](https://github.com/Xibitol/DrawLib/wiki/Config#add-a-color)
 ## Box and Rounded box
 They function draw a box, `Box(x, y, width, height, color)` or a rounded box, `RoundedBox(cornerRadius, x, y, width, height, color)`.
 ## Box border and Rounded box border
