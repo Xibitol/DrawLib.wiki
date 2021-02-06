@@ -1,7 +1,7 @@
 Here, the DrawLib wiki. All example can be used in your script. Think about import `drawlib.lua` file and call `LoadFont()` only in client side for use your fonts.
 
 ## Function
-[Color](https://github.com/Xibitol/DrawLib/wiki/Function#color)  
+[Parameters](https://github.com/Xibitol/DrawLib/wiki/Function#parameters)  
 [Box and Rounded box](https://github.com/Xibitol/DrawLib/wiki/Function#box-and-rounded-box)  
 [Box border and Rounded box border](https://github.com/Xibitol/DrawLib/wiki/Function#box-border-and-rounded-box-border)  
 [Outline box](https://github.com/Xibitol/DrawLib/wiki/Function#outline-box)  
