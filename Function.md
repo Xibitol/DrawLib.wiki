@@ -1,4 +1,4 @@
-## Color
+## Parameters
 In all parameters of functions that require colors, you can use gmod's `Color()` function or the name of one of your colors.See [Add a color](https://github.com/Xibitol/DrawLib/wiki/Config#add-a-color)  
 Example :
 ```lua
