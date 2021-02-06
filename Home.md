@@ -1,1 +1,1 @@
-Welcome to the DrawLib wiki!
+Here, the DrawLib wiki. All example can be used in your script. Think about import `drawlib.lua` file and call `LoadFont()` only in client side for use your fonts.
