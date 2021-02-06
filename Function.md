@@ -18,7 +18,7 @@ They function draw an image, `Image(x, y, width, height, material, color)` or a 
 With they function, you can get a text size in function of the font `GetTextSize(text, font)` and draw a text `Text(text, font, x, y, color, xalign, yalign)`. See [gmod text align wiki](https://wiki.facepunch.com/gmod/Enums/TEXT_ALIGN) for xalign and yalign.
 Example :
 ```lua
-DrawLib.Text("Test", "DL25", 0, 0, DrawLib.SetColor("white"), TEXT_ALIGN_CENTER, TEXT_ALIGN_LEFT)
+DrawLib.Text("Test", "DL25", 0, 0, "white", TEXT_ALIGN_CENTER, TEXT_ALIGN_LEFT)
 ```
 You can also draw a text with different color, `Texts(x, y, xalign, yalign, texts)`. For example, you draw `DrawLib` with Draw in white and Lib in blue. The `texts` variable is a table. Elements of him table must have `text` : the text part you want to draw, `color` : the color of this part and `font` : the font of this part. All elements corresponds to the text you want to draw.
 Example :
