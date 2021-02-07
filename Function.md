@@ -7,15 +7,15 @@ DrawLib.Box(0, 0, 20, 20, Color(255, 255, 255, 255))
 DrawLib.Box(0, 0, 20, 20, "white")
 -- or manually
 DrawLib.Box(0, 0, 20, 20, DrawLib.Color("white"))
-```
+```  
 ## Box and Rounded box
-They function draw a box, `Box(x, y, width, height, color)` or a rounded box, `RoundedBox(cornerRadius, x, y, width, height, color)`.
-## Box border and Rounded box border
-They function draw a box with border, `BoxBorder(x, y, width, height, color, borderRadius, borderColor)` or a rounded box with border, `RoundedBoxBorder(cornerRaduis, x, y, width, height, color, borderRadius, borderColor)`.
+They function draw a box, `Box(x, y, width, height, color)` or a rounded box, `RoundedBox(cornerRadius, x, y, width, height, color)`.  
+## Box border
+This function draw a box with border, `BoxBorder(x, y, width, height, color, borderRadius, borderColor)`.  
 ## Outline box
-They function draw a outline box, `OutlineBox(x, y, width, height, color, borderRadius)`.
+They function draw a outline box, `OutlineBox(x, y, width, height, color, borderRadius)`.  
 ## Image and RotatedImage
-They function draw an image, `Image(x, y, width, height, material, color)` or a image with rotation `ImageRotated(x, y, width, height, rotation, material, color)`.
+They function draw an image, `Image(x, y, width, height, material, color)` or a image with rotation `ImageRotated(x, y, width, height, rotation, material, color)`.  
 ## Text functions
 With they function, you can get a text size in function of the font `GetTextSize(text, font)` and draw a text `Text(text, font, x, y, color, xalign, yalign)`. See [gmod text align wiki](https://wiki.facepunch.com/gmod/Enums/TEXT_ALIGN) for xalign and yalign.
 Example :
