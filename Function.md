@@ -10,8 +10,8 @@ DrawLib.Box(0, 0, 20, 20, "white")
 This function return one of your color set in the config, `Color(color)`. `color` parameter correspond to the color name.  
 ## Box and Rounded box
 They function draw a box, `Box(x, y, width, height, color)` or a rounded box, `RoundedBox(cornerRadius, x, y, width, height, color)`.  
-## Box border
-This function draw a box with border, `BoxBorder(x, y, width, height, color, borderRadius, borderColor)`.  
+## Box border and Rounded box border
+They function draw a box with border, `BoxBorder(x, y, width, height, color, borderRadius, borderColor)` and draw a rounded box with border but alpha colors not working, `RoundedBoxBorder(cornerRadius, x, y, width, height, color, borderRadius, borderColor)`.  
 ## Outline box
 They function draw a outline box, `OutlineBox(x, y, width, height, color, borderRadius)`.  
 ## Image and RotatedImage
