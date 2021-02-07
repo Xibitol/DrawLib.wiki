@@ -6,6 +6,8 @@ DrawLib.Box(0, 0, 20, 20, Color(255, 255, 255, 255))
 -- or
 DrawLib.Box(0, 0, 20, 20, "white")
 ```  
+## Color
+This function return one of your color set in the config, `Color(color)`. `color` parameter correspond to the color name.  
 ## Box and Rounded box
 They function draw a box, `Box(x, y, width, height, color)` or a rounded box, `RoundedBox(cornerRadius, x, y, width, height, color)`.  
 ## Box border
@@ -27,6 +29,4 @@ DrawLib.Texts(0, 0, TEXT_ALIGN_CENTER, TEXT_ALIGN_LEFT, {
     {text = "Draw", color = "white", font = "ZL25"},
     {text = "Lib", color = Color(0, 0, 255, 255), font = "ZL25"}
 })
-```  
-## Color function
-This function return one of your color set in the config, `Color(color)`. `color` parameter correspond to the color name.
+```
