@@ -7,6 +7,7 @@ Here, the DrawLib wiki. All example can be used in your script. Think about impo
 [Outline box](https://github.com/Xibitol/DrawLib/wiki/Function#outline-box)  
 [Image and RotatedImage](https://github.com/Xibitol/DrawLib/wiki/Function#image-and-rotatedimage)  
 [Text functions](https://github.com/Xibitol/DrawLib/wiki/Function#text-functions)  
+[Color](https://github.com/Xibitol/DrawLib/wiki/Function#color)  
 ## Config
-[Create a font](https://github.com/Xibitol/DrawLib/wiki/Function#create-a-font)  
-[Add a color](https://github.com/Xibitol/DrawLib/wiki/Function#add-a-color)  
+[Create a font](https://github.com/Xibitol/DrawLib/wiki/Config#create-a-font)  
+[Add a color](https://github.com/Xibitol/DrawLib/wiki/Config#add-a-color)  
