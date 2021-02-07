@@ -29,4 +29,4 @@ DrawLib.Texts(0, 0, TEXT_ALIGN_CENTER, TEXT_ALIGN_LEFT, {
 })
 ```  
 ## Color function
-This function return one of your color set in the config, `Color(color)`. `color` parameter correspond to the color name
+This function return one of your color set in the config, `Color(color)`. `color` parameter correspond to the color name.
