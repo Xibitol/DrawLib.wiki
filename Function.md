@@ -1,12 +1,10 @@
 ## Parameters
-In all parameters of functions that require colors, you can use gmod's `Color()` function or the name of one of your colors. See [Add a color](https://github.com/Xibitol/DrawLib/wiki/Config#add-a-color). You can use manually the `Color()` function for get one of your colors. 
+In all parameters of functions that require colors, you can use gmod's `Color()` function or the name of one of your colors. See [Add a color](https://github.com/Xibitol/DrawLib/wiki/Config#add-a-color).
 Example :
 ```lua
 DrawLib.Box(0, 0, 20, 20, Color(255, 255, 255, 255))
 -- or
 DrawLib.Box(0, 0, 20, 20, "white")
--- or manually
-DrawLib.Box(0, 0, 20, 20, DrawLib.Color("white"))
 ```  
 ## Box and Rounded box
 They function draw a box, `Box(x, y, width, height, color)` or a rounded box, `RoundedBox(cornerRadius, x, y, width, height, color)`.  
@@ -29,4 +27,6 @@ DrawLib.Texts(0, 0, TEXT_ALIGN_CENTER, TEXT_ALIGN_LEFT, {
     {text = "Draw", color = "white", font = "ZL25"},
     {text = "Lib", color = Color(0, 0, 255, 255), font = "ZL25"}
 })
-```
+```  
+## Color function
+This function return one of your color set in the config, `Color(color)`. `color` parameter correspond to the color name
