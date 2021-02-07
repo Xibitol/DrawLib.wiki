@@ -3,7 +3,7 @@ Here, the DrawLib wiki. All example can be used in your script. Think about impo
 ## Function
 [Parameters](https://github.com/Xibitol/DrawLib/wiki/Function#parameters)  
 [Box and Rounded box](https://github.com/Xibitol/DrawLib/wiki/Function#box-and-rounded-box)  
-[Box border and Rounded box border](https://github.com/Xibitol/DrawLib/wiki/Function#box-border-and-rounded-box-border)  
+[Box border](https://github.com/Xibitol/DrawLib/wiki/Function#box-border)  
 [Outline box](https://github.com/Xibitol/DrawLib/wiki/Function#outline-box)  
 [Image and RotatedImage](https://github.com/Xibitol/DrawLib/wiki/Function#image-and-rotatedimage)  
 [Text functions](https://github.com/Xibitol/DrawLib/wiki/Function#text-functions)  
